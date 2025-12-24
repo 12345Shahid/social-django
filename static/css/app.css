@@ -1,0 +1,45 @@
+body {
+    background-color: #ff00ff !important; /* Hot Pink */
+    font-family: 'Comic Sans MS', cursive, sans-serif !important;
+}
+
+.sidebar {
+    background-color: #00ff00 !important; /* Neon Green */
+    border-right: 5px dashed #0000ff !important; /* Blue dashed */
+}
+
+.nav-link {
+    color: #ff4500 !important; /* OrangeRed */
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.nav-link:hover {
+    background-color: #ffff00 !important; /* Yellow */
+    color: #000 !important;
+}
+
+.post-card {
+    background-color: #00ffff !important; /* Cyan */
+    border: 10px double #ff0000 !important; /* Red double border */
+    border-radius: 50px !important;
+    padding: 20px;
+    box-shadow: 10px 10px 5px #888888;
+}
+
+h4, h5, p {
+    color: #000080 !important; /* Navy */
+}
+
+.btn-outline-primary {
+    background-color: #ffa500 !important; /* Orange */
+    color: #fff !important;
+    border-radius: 20px !important;
+    border: 3px solid #fff !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: #800080 !important; /* Purple */
+    transform: rotate(5deg);
+}
